@@ -1,0 +1,7 @@
+streamlit
+nflreadpy
+polars
+scipy
+requests
+numpy
+plotly
